@@ -1,0 +1,2 @@
+Khi nào thì nên dùng arrow function
+An arrow function doesn’t have its own this value and the arguments object. Therefore, you should not use it as an event handler, a method of an object, a method of a class, or a prototype method, or when you have a function that uses the arguments object.
